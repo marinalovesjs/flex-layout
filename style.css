@@ -1,0 +1,209 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Кнопки */
+.btn {
+  border: 1px solid #111;
+  background: transparent;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn--primary {
+  background: #111;
+  color: #fff;
+}
+.btn--ghost {
+  background: transparent;
+  color: #111;
+}
+/* =========================
+   Эффекты кнопок
+   ========================= */
+
+.btn {
+  transition:
+    transform 0.15s ease,
+    opacity 0.15s ease,
+    background-color 0.15s ease,
+    color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+  opacity: 0.85;
+}
+
+.btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(17, 17, 17, 0.25);
+}
+
+/* Основная кнопка */
+.btn--primary:hover {
+  opacity: 0.92;
+}
+
+/* Прозрачная кнопка */
+.btn--ghost:hover {
+  background: #111;
+  color: #fff;
+}
+
+.btn--ghost:active {
+  background: #111;
+  color: #fff;
+  opacity: 0.85;
+}
+
+/* Header на flex */
+.header {
+  display: flex;              /* включили flex */
+  align-items: center;        /* выравнивание по вертикали */
+  justify-content: center; /* разнесли элементы по краям */
+  gap: 16px;
+  padding: 14px 16px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+}
+
+.logo {
+  text-decoration: none;
+  font-weight: 800;
+  color: #111;
+  font-size: 20px;
+}
+
+.nav {
+  display: flex;
+  gap: 14px;                  /* расстояние между ссылками */
+  flex-wrap: wrap;            /* если мало места — перенос */
+  justify-content: center;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: #111;
+  opacity: 0.8;
+}
+.nav__link:hover { opacity: 1; }
+
+/* Hero: две колонки на flex */
+.hero {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  align-items: stretch;
+}
+
+.hero__content {
+  flex: 1 1 520px; /* растёт, сжимается, базовая ширина */
+  padding: 18px;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+}
+
+.hero__card {
+  flex: 0 1 360px; /* не обязана расти, но может сжиматься */
+}
+
+.hero__title { margin: 0 0 10px; }
+.hero__text { margin: 0 0 16px; opacity: 0.85; }
+
+.hero__actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Карточка */
+.card {
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 18px;
+  height: 100%;
+}
+
+.card__title { margin: 0 0 10px; }
+.card__text { margin: 0 0 16px; opacity: 0.85; }
+
+.card__meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  border: 1px solid #111;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Features: ряд карточек на flex */
+.features {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+ 
+}
+
+.feature {
+  flex: 1 1 320px; /* минимум ~240px, дальше распределяются */
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.feature__title { margin: 0 0 8px; }
+.feature__text { margin: 0; opacity: 0.85; }
+
+/* =========================
+   Адаптив (мобильная версия)
+   ========================= */
+
+@media (max-width: 768px) {
+
+  /* Hero → колонка */
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero__card {
+    flex: 1 1 auto;
+  }
+
+  /* Кнопки → столбиком и на всю ширину */
+  .hero__actions {
+    flex-direction: column;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  /* Header → колонка */
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .nav {
+    justify-content: center;
+  }
+}
+

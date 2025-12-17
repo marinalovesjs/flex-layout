@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flex layout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <!-- Header -->
+    <header class="header">
+      <a class="logo" href="#">Marina</a>
+
+      <nav class="nav">
+        <a class="nav__link" href="#">Главная</a>
+        <a class="nav__link" href="#">Проекты</a>
+        <a class="nav__link" href="#">Контакты</a>
+      </nav>
+
+      <button class="btn btn--primary">Войти</button>
+    </header>
+
+    <!-- Hero -->
+    <main class="hero">
+      <section class="hero__content">
+        <h1 class="hero__title">Верстаем на Flex </h1>
+        <p class="hero__text">
+          Здесь мы тренируем базовые паттерны: выравнивание, отступы, переносы, адаптив.
+        </p>
+
+        <div class="hero__actions">
+          <button class="btn btn--primary">Начать</button>
+          <button class="btn btn--ghost">Посмотреть код</button>
+        </div>
+      </section>
+
+      <aside class="hero__card">
+        <div class="card">
+          <h2 class="card__title">Карточка</h2>
+          <p class="card__text">Тут может быть картинка, статистика, виджет или что угодно.</p>
+          <div class="card__meta">
+            <span class="pill">Flex</span>
+            <span class="pill">Layout</span>
+            <span class="pill">Responsive</span>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Features -->
+    <section class="features">
+      <article class="feature">
+        <h3 class="feature__title">Быстро</h3>
+        <p class="feature__text">Flex идеально для рядов, колонок и выравнивания.</p>
+      </article>
+
+      <article class="feature">
+        <h3 class="feature__title">Понятно</h3>
+        <p class="feature__text">Одна ось главная, другая поперечная — и магия контролируемая.</p>
+      </article>
+
+      <article class="feature">
+        <h3 class="feature__title">Адаптивно</h3>
+        <p class="feature__text">Переносы и смена направления решают половину макетов.</p>
+      </article>
+    </section>
+  </div>
+</body>
+</html>
